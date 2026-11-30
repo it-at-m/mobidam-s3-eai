@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - 'sprint'
+  workflow_dispatch:
 
 jobs:
   build-and-docker-push:
