@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Git checkout to main branch # Releases are published on main branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with: { ref: main }
 
       - name: Install Java and Maven
@@ -62,7 +62,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Git checkout to main branch # Releases are published on main branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with: { ref: main }
 
       - name: Get New Project Version
@@ -90,7 +90,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Git checkout to sprint branch # Snapshots are published on sprint branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with: { ref: sprint }
 
       - name: Set Maven Project Version
